@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Ujima SACCO</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <span class="logo-text">Ujima <span class="logo-accent">SACCO</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="apply.html">Apply</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <h1>Our Services</h1>
+  <p>Loan products designed around your harvest cycle — not a bank calendar.</p>
+</section>
+
+<section class="services-section">
+  <div class="container">
+
+    <h2 class="section-title">Loan Products</h2>
+    <p class="section-subtitle">Every product is designed for the reality of informal traders in Kenya and Uganda</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Tier 1 — Starter Loan</h3>
+        <div class="service-amount">Up to KES 15,000</div>
+        <p>Approved by the Guardian Agent independently. Ideal for restocking market goods, buying seeds, or covering school fees during low season.</p>
+        <ul class="service-features">
+          <li>Fast approval — within 24 hours</li>
+          <li>No collateral required</li>
+          <li>Repayment aligned with harvest season</li>
+          <li>Available via USSD — no smartphone needed</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <h3>Tier 2 — Growth Loan</h3>
+        <div class="service-amount">KES 15,001 — 50,000</div>
+        <p>Reviewed by a human loan officer with full context from the Hunter Agent. Ideal for expanding your market stall, buying equipment, or scaling your business.</p>
+        <ul class="service-features">
+          <li>Human officer review within 48 hours</li>
+          <li>Harvest cycle repayment schedule</li>
+          <li>Financial coaching included</li>
+          <li>Challenge any decision via *#123#</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <h3>Tier 3 — Enterprise Loan</h3>
+        <div class="service-amount">KES 50,001 — 200,000</div>
+        <p>For established vendors and cooperative members ready to take their business to the next level. Full human review with community context assessment.</p>
+        <ul class="service-features">
+          <li>Senior loan officer assigned</li>
+          <li>Business advisory session included</li>
+          <li>Flexible repayment terms</li>
+          <li>Cooperative group applications accepted</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <h3>Emergency Loan</h3>
+        <div class="service-amount">Up to KES 10,000</div>
+        <p>For members facing urgent financial distress — medical emergencies, school fee deadlines, or drought impact. Fast tracked through the Guardian Agent.</p>
+        <ul class="service-features">
+          <li>Decision within 6 hours</li>
+          <li>No penalty for early repayment</li>
+          <li>Automatic financial coaching follow-up</li>
+          <li>Linked to drought insurance options</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="eligibility-section">
+      <h2 class="section-title">Who Can Apply</h2>
+      <p class="section-subtitle">If you earn income from your own work you are likely eligible</p>
+      <div class="eligibility-grid">
+        <div class="eligibility-card">
+          <div class="eligibility-icon">🛒</div>
+          <h4>Market Vendors</h4>
+          <p>Mama mboga, grain traders, cloth sellers, vegetable vendors — if you sell at a market you qualify.</p>
+        </div>
+        <div class="eligibility-card">
+          <div class="eligibility-icon">🌾</div>
+          <h4>Smallholder Farmers</h4>
+          <p>Maize, matooke, beans, shea butter — seasonal income is assessed fairly using your actual harvest cycle.</p>
+        </div>
+        <div class="eligibility-card">
+          <div class="eligibility-icon">🏍️</div>
+          <h4>Boda-Boda Operators</h4>
+          <p>Transport workers with regular daily income assessed through mobile money transaction history.</p>
+        </div>
+        <div class="eligibility-card">
+          <div class="eligibility-icon">👩‍👩‍👧</div>
+          <h4>Women Cooperatives</h4>
+          <p>Chama groups and savings cooperatives can apply together with group repayment structures available.</p>
+        </div>
+		<div class="eligibility-card">
+  <div class="eligibility-icon">👔</div>
+  <h4>Formal Employees</h4>
+  <p>Teachers, government workers, healthcare staff, and office employees can access top-up loans and emergency products with repayment aligned to salary dates.</p>
+</div>
+
+<div class="eligibility-card">
+  <div class="eligibility-icon">🌿</div>
+  <h4>Shamba Owners</h4>
+  <p>Small-scale shamba owners growing maize, vegetables, or mixed crops are assessed using actual seasonal harvest income — not arbitrary salary equivalents.</p>
+</div>
+      </div>
+    </div>
+
+    <div class="how-it-works">
+      <h2 class="section-title">How the AI Assessment Works</h2>
+      <p class="section-subtitle">Fair, transparent, and always with a human in the loop</p>
+      <div class="steps-grid">
+        <div class="how-step">
+          <div class="how-number">1</div>
+          <h4>You Apply</h4>
+          <p>Submit your application via USSD, SMS, or this website. No smartphone required.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-number">2</div>
+          <h4>Scout Prepares You</h4>
+          <p>The Scout Agent explains the process and helps you understand what information is needed.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-number">3</div>
+          <h4>Guardian Assesses Fairly</h4>
+          <p>Guardian reviews your actual income patterns including seasonal cashflow — not just monthly salary figures.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-number">4</div>
+          <h4>Human Officer Decides</h4>
+          <p>For loans above KES 15,000 a named human loan officer reviews everything and makes the final decision.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-number">5</div>
+          <h4>You Receive Funds</h4>
+          <p>Funds are disbursed directly to your M-Pesa or mobile money account within 24 to 48 hours of approval.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-number">6</div>
+          <h4>You Repay on Your Terms</h4>
+          <p>Repayment schedules are built around your harvest season — not arbitrary monthly deadlines.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Ready to Apply?</h2>
+    <p>Join thousands of market vendors who have already accessed fair credit through Ujima SACCO.</p>
+    <a href="apply.html" class="btn-primary">Start Your Application</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Ujima SACCO</h4>
+        <p>Empowering market vendors, smallholder farmers, and informal traders across Kenya and Uganda with fair, ethical AI-powered lending.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Phone: 0800-UJIMA</p>
+        <p>Email: info@ujima.co.ke</p>
+        <p>Nairobi, Kenya</p>
+        <p>Kampala, Uganda</p>
+      </div>
+      <div class="footer-col">
+        <h4>Human Review</h4>
+        <p>To challenge any loan decision dial:</p>
+        <p class="highlight">*#123#</p>
+        <p>A human officer will contact you within 48 hours.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Ujima SACCO. All rights reserved. Regulated by SASRA.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="chat-button" onclick="toggleChat()">
+  <span class="chat-icon">💬</span>
+</div>
+
+<div class="chat-window" id="chatWindow">
+  <div class="chat-header">
+    <div class="chat-title">
+      <div class="chat-avatar">U</div>
+      <div>
+        <p class="chat-name">Ujima Assistant</p>
+        <p class="chat-status">AI Powered — Always Here</p>
+      </div>
+    </div>
+    <button class="chat-close" onclick="toggleChat()">✕</button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="message bot">
+      <p>Hello! I am Ujima's AI loan assistant. I can help you with loan eligibility, repayment schedules, and the application process. How can I help you today?</p>
+    </div>
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="chatInput" placeholder="Type your question..." onkeypress="handleKeyPress(event)">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<style>
+.service-features {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.service-features li {
+  font-size: 0.9rem;
+  color: #555555;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.service-features li::before {
+  content: '✓';
+  color: #1a5c38;
+  position: absolute;
+  left: 0;
+  font-weight: 600;
+}
+
+.eligibility-section {
+  margin-top: 5rem;
+}
+
+.eligibility-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.eligibility-card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  background-color: #f8f8f8;
+  border-radius: 10px;
+}
+
+.eligibility-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.eligibility-card h4 {
+  color: #1a5c38;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.eligibility-card p {
+  font-size: 0.9rem;
+  color: #555555;
+}
+
+.how-it-works {
+  margin-top: 5rem;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.how-step {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.how-number {
+  width: 48px;
+  height: 48px;
+  background-color: #f0a500;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  margin: 0 auto 1rem;
+}
+
+.how-step h4 {
+  color: #1a5c38;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.how-step p {
+  font-size: 0.9rem;
+  color: #555555;
+}
+</style>
+
+<script src="script.js"></script>
+</body>
+</html>

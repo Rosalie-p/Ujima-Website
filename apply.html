@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply — Ujima SACCO</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <span class="logo-text">Ujima <span class="logo-accent">SACCO</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="apply.html" class="active">Apply</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <h1>Apply for a Loan</h1>
+  <p>A fair assessment using your actual income patterns — not just a salary slip.</p>
+</section>
+
+<section class="apply-section">
+  <div class="container">
+
+    <div class="apply-intro">
+      <h2 class="section-title">Before You Apply</h2>
+      <p class="section-subtitle">Have these details ready to make the process faster</p>
+      <div class="docs-grid">
+        <div class="doc-card">
+          <h4>Identity</h4>
+          <p>Your national ID number or passport number.</p>
+        </div>
+        <div class="doc-card">
+          <h4>Phone Number</h4>
+          <p>Your M-Pesa registered phone number for income verification and fund disbursement.</p>
+        </div>
+        <div class="doc-card">
+          <h4>Income Information</h4>
+          <p>Approximate monthly or seasonal income from your business or farm.</p>
+        </div>
+        <div class="doc-card">
+          <h4>Cooperative Membership</h4>
+          <p>If you are a member of a chama or savings cooperative please have your membership number ready.</p>
+        </div>
+      </div>
+    </div>
+
+    <form class="apply-form" id="applyForm">
+      <h2 style="color: #1a5c38; margin-bottom: 1.5rem; font-size: 1.5rem;">Loan Application Form</h2>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="Grace" required>
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Akinyi" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="0712 345 678" required>
+        </div>
+        <div class="form-group">
+          <label>National ID Number</label>
+          <input type="text" placeholder="12345678" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>County or District</label>
+        <input type="text" placeholder="Kakamega County" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Occupation</label>
+          <select required>
+            <option value="">Select your occupation</option>
+            <option>Market Vendor</option>
+            <option>Smallholder Farmer — Maize</option>
+            <option>Smallholder Farmer — Matooke</option>
+            <option>Smallholder Farmer — Other</option>
+            <option>Mama Mboga</option>
+            <option>Shea Butter Trader</option>
+            <option>Boda-Boda Operator</option>
+            <option>Women Cooperative Member</option>
+            <option>Other Informal Trader</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Harvest Season (if applicable)</label>
+          <select>
+            <option value="">Select harvest season</option>
+            <option>March — April (Long Rains)</option>
+            <option>July — August (Short Rains)</option>
+            <option>October — November (Main Harvest)</option>
+            <option>Not applicable</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Monthly Income (KES)</label>
+          <input type="number" placeholder="12000" required>
+        </div>
+        <div class="form-group">
+          <label>Loan Amount Requested (KES)</label>
+          <input type="number" placeholder="28000" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Number of Dependants</label>
+          <input type="number" placeholder="3" min="0">
+        </div>
+        <div class="form-group">
+          <label>Children Under 5</label>
+          <select>
+            <option value="">Select</option>
+            <option>None</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3 or more</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Purpose of Loan</label>
+        <select required>
+          <option value="">Select loan purpose</option>
+          <option>School fees</option>
+          <option>Restocking market goods</option>
+          <option>Buying seeds or farming inputs</option>
+          <option>Medical emergency</option>
+          <option>Business expansion</option>
+          <option>Equipment purchase</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Tell us about your business or income source</label>
+        <textarea placeholder="Describe your business, how long you have been operating, and how you plan to repay the loan..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Are you a member of a chama or savings cooperative?</label>
+        <select>
+          <option value="">Select</option>
+          <option>Yes — I am an active member</option>
+          <option>No — I am not currently a member</option>
+        </select>
+      </div>
+
+      <div class="consent-box">
+        <input type="checkbox" id="consent" required>
+        <label for="consent">I consent to Ujima SACCO processing my personal and financial data to assess my loan application. I understand my data will be stored on African servers under Kenya Data Protection Act 2022 and will not be shared with external partners without my explicit consent.</label>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Application</button>
+
+      <div class="success-message" id="successMessage">
+        Your application has been received. Our Scout Agent will send you an SMS confirmation within 30 minutes. A loan officer will be in touch within 48 hours. Thank you for trusting Ujima SACCO.
+      </div>
+
+      <p class="form-notice">By submitting this form you agree to our terms and conditions. You can challenge any loan decision by dialling *#123#. All decisions are made by a human loan officer for loans above KES 15,000.</p>
+    </form>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Ujima SACCO</h4>
+        <p>Empowering market vendors, smallholder farmers, and informal traders across Kenya and Uganda with fair, ethical AI-powered lending.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="apply.html">Apply</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Phone: 0800-UJIMA</p>
+        <p>Email: info@ujima.co.ke</p>
+        <p>Nairobi, Kenya</p>
+        <p>Kampala, Uganda</p>
+      </div>
+      <div class="footer-col">
+        <h4>Human Review</h4>
+        <p>To challenge any loan decision dial:</p>
+        <p class="highlight">*#123#</p>
+        <p>A human officer will contact you within 48 hours.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Ujima SACCO. All rights reserved. Regulated by SASRA.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="chat-button" onclick="toggleChat()">
+  <span class="chat-icon">💬</span>
+</div>
+
+<div class="chat-window" id="chatWindow">
+  <div class="chat-header">
+    <div class="chat-title">
+      <div class="chat-avatar">U</div>
+      <div>
+        <p class="chat-name">Ujima Assistant</p>
+        <p class="chat-status">AI Powered — Always Here</p>
+      </div>
+    </div>
+    <button class="chat-close" onclick="toggleChat()">✕</button>
+  </div>
+  <div class="chat-messages" id="chatMessages">
+    <div class="message bot">
+      <p>Hello! I am Ujima's AI loan assistant. I can help you with loan eligibility, repayment schedules, and the application process. How can I help you today?</p>
+    </div>
+  </div>
+  <div class="chat-input-area">
+    <input type="text" id="chatInput" placeholder="Type your question..." onkeypress="handleKeyPress(event)">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<style>
+.apply-intro {
+  margin-bottom: 3rem;
+}
+
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.doc-card {
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  padding: 1.25rem;
+  border-top: 3px solid #f0a500;
+}
+
+.doc-card h4 {
+  color: #1a5c38;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.doc-card p {
+  font-size: 0.88rem;
+  color: #555555;
+}
+
+.consent-box {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: #f8f8f8;
+  border-radius: 6px;
+}
+
+.consent-box input {
+  margin-top: 3px;
+  flex-shrink: 0;
+  width: auto;
+}
+
+.consent-box label {
+  font-size: 0.85rem;
+  color: #555555;
+  line-height: 1.6;
+}
+</style>
+
+<script src="script.js"></script>
+</body>
+</html>
